@@ -1,0 +1,12 @@
+Git and GitHub Basics
+
+Git is a version control system used to track changes in files and manage project history. It allows developers to work on projects efficiently and revert to previous versions when needed.
+
+GitHub is a cloud-based platform that hosts Git repositories. It provides features like collaboration, issue tracking, and project management.
+
+Basic Concepts:
+1. Commit – Saving changes in the project.
+2. Push – Uploading changes from local system to GitHub repository.
+3. Branch – A separate line of development used to work on new features without affecting the main project.
+
+This file is created to practice adding files to a GitHub repository.
